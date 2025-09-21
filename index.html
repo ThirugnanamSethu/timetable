@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Advanced Timetable Scheduler</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>Advanced Automatic Timetable Scheduler</h1>
+
+  <form id="subjectForm">
+    <input type="text" id="subjectName" placeholder="Subject Name" required />
+    <input type="number" id="duration" placeholder="Duration (hours)" min="1" max="4" required />
+    <input type="time" id="startTime" required />
+    <label>Select days (Ctrl/Cmd + click multiple):</label>
+    <select id="daySelect" multiple size="6" required>
+      <option value="Mon">Monday</option>
+      <option value="Tue">Tuesday</option>
+      <option value="Wed">Wednesday</option>
+      <option value="Thu">Thursday</option>
+      <option value="Fri">Friday</option>
+      <option value="Sat">Saturday</option>
+    </select>
+    <button type="submit">Add Subject</button>
+  </form>
+
+  <div class="buttons">
+    <button id="generateBtn">Generate Timetable</button>
+    <button id="resetBtn">Reset Timetable</button>
+    <button id="saveBtn">Save Timetable</button>
+    <button id="loadBtn">Load Timetable</button>
+    <button id="exportBtn">Export as CSV</button>
+  </div>
+
+  <div id="timetable"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
